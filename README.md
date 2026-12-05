@@ -4,6 +4,11 @@
 
 配套的琉璃主题适配见：[tianyangsa-bit/qqnt-liuli-theme-9.9.37](https://github.com/tianyangsa-bit/qqnt-liuli-theme-9.9.37)
 
+## Linux 版本
+Linux QQ 根本没有文件校验因此简单得多，可以移步 `./linux` 文件夹获得一个 `boot.js` 启动小垫片和一个同样的安装脚本。
+
+实测于 CachyOS。
+
 ## 两个拦路的东西
 
 ### 1. package.json 的 RSA 签名校验（`error code v2:-8`）
